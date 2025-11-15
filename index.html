@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>MSCODE | موقع شامل</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: #0a0a0a;
+    color: white;
+    font-family: Tahoma;
+}
+
+header {
+    background: #0077ff;
+    padding: 25px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    border-bottom: 3px solid #004c99;
+}
+
+nav {
+    background: #000;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #0aa5ff;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+section {
+    display: none;
+    padding: 20px;
+}
+
+.active {
+    display: block;
+}
+
+.box {
+    background: #141414;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    border: 1px solid #222;
+}
+
+code {
+    background: #000;
+    padding: 10px;
+    display: block;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    direction: ltr;
+}
+
+input, button {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 5px;
+}
+
+button {
+    background: #0077ff;
+    color: white;
+    font-size: 18px;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #000;
+    margin-top: 20px;
+    color: #aaa;
+}
+</style>
+
+<script>
+function showSection(id) {
+    document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>MSCODE - منصة تعليم البرمجة</header>
+
+<nav>
+    <a href="#" onclick="showSection('home')">الرئيسية</a>
+    <a href="#" onclick="showSection('tools')">الأدوات</a>
+    <a href="#" onclick="showSection('codes')">الأكواد</a>
+    <a href="#" onclick="showSection('contact')">تواصل</a>
+    <a href="#" onclick="showSection('login')">تسجيل الدخول</a>
+</nav>
+
+<!-- الصفحة الرئيسية -->
+<section id="home" class="active box">
+    <h2>مرحبا بك في MSCODE</h2>
+    <p>منصة تقدم أكواد وأدوات بايثون، تيرمكس، كالي لينكس، HTML، JavaScript.</p>
+</section>
+
+<!-- الأدوات -->
+<section id="tools" class="box">
+    <h2>🔹 أدوات بايثون</h2>
+
+    <h3>مولّد كلمات سر</h3>
+    <code>
+import random<br>
+chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"<br>
+print("".join(random.choice(chars) for i in range(12)))
+    </code>
+
+    <h3>سكان بورتات</h3>
+    <code>
+import socket<br>
+ip = "127.0.0.1"<br>
+for port in range(1,500):<br>
+&nbsp;&nbsp;s = socket.socket()<br>
+&nbsp;&nbsp;if s.connect_ex((ip,port)) == 0:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;print("Open:", port)<br>
+&nbsp;&nbsp;s.close()
+    </code>
+
+    <h2>🔹 أوامر كالي لينكس</h2>
+    <code>nmap -A 192.168.1.1</code>
+    <code>sqlmap -u "http://site.com/?id=1" --dbs</code>
+
+    <h2>🔹 أوامر تيرمكس</h2>
+    <code>pkg update && pkg upgrade</code>
+    <code>pkg install python</code>
+    <code>git clone https://github.com/sqlmapproject/sqlmap</code>
+</section>
+
+<!-- الأكواد -->
+<section id="codes" class="box">
+    <h2>HTML صفحة ترحيب</h2>
+    <code>
+&lt;h1&gt;مرحبا بكم في MSCODE&lt;/h1&gt;<br>
+&lt;p&gt;تعلم معنا البرمجة بسهولة&lt;/p&gt;
+    </code>
+
+    <h2>JavaScript تنبيه</h2>
+    <code>
+&lt;script&gt;<br>
+alert("مرحبا بك!");<br>
+&lt;/script&gt;
+    </code>
+
+    <h2>Python – طباعة نص</h2>
+    <code>
+print("MSCODE - تعلم البرمجة")
+    </code>
+</section>
+
+<!-- التواصل -->
+<section id="contact" class="box">
+    <h2>📩 تواصل معنا</h2>
+    <p>Telegram: @IlMBVIP</p>
+    <p>Instagram: @ffbetams</p>
+    <p>TikTok: @maliyanamali</p>
+</section>
+
+<!-- تسجيل الدخول -->
+<section id="login" class="box">
+    <h2>🔐 تسجيل الدخول</h2>
+    <form>
+        <label>اسم المستخدم</label><br>
+        <input type="text"><br><br>
+
+        <label>كلمة المرور</label><br>
+        <input type="password"><br><br>
+
+        <button>دخول</button>
+    </form>
+</section>
+
+<footer>
+    الحقوق © 2025 – MSCODE  
+</footer>
+
+</body>
+</html>
